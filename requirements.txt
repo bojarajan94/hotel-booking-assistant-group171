@@ -1,0 +1,6 @@
+# Core (needed to run the assistant and tests)
+streamlit==1.39.0
+pytest==8.3.3
+# Optional LLM back end (NLU_BACKEND=llm) talks to any OpenAI-compatible server over HTTP
+# using only the Python standard library - no extra package needed in the app.
+# To host a model on the lab GPU, install separately:  pip install vllm

@@ -1,0 +1,7 @@
+[
+  {"booking_id": "HTL-SEED01", "room_id": "301", "room_type": "Suite", "check_in": "2026-12-24", "check_out": "2026-12-27", "nights": 3, "guests": 4, "rate_per_night": 7500, "total_inr": 22500, "status": "CONFIRMED"},
+  {"booking_id": "HTL-SEED02", "room_id": "302", "room_type": "Suite", "check_in": "2026-12-23", "check_out": "2026-12-26", "nights": 3, "guests": 3, "rate_per_night": 7500, "total_inr": 22500, "status": "CONFIRMED"},
+  {"booking_id": "HTL-SEED03", "room_id": "201", "room_type": "Double", "check_in": "2026-12-31", "check_out": "2027-01-02", "nights": 2, "guests": 2, "rate_per_night": 4000, "total_inr": 8000, "status": "CONFIRMED"},
+  {"booking_id": "HTL-SEED04", "room_id": "202", "room_type": "Double", "check_in": "2026-12-30", "check_out": "2027-01-02", "nights": 3, "guests": 2, "rate_per_night": 4000, "total_inr": 12000, "status": "CONFIRMED"},
+  {"booking_id": "HTL-SEED05", "room_id": "203", "room_type": "Double", "check_in": "2026-12-31", "check_out": "2027-01-01", "nights": 1, "guests": 1, "rate_per_night": 4000, "total_inr": 4000, "status": "CONFIRMED"}
+]

@@ -1,0 +1,10 @@
+[
+  {"room_id": "101", "room_type": "Single", "capacity": 1, "rate": 2500},
+  {"room_id": "102", "room_type": "Single", "capacity": 1, "rate": 2500},
+  {"room_id": "103", "room_type": "Single", "capacity": 1, "rate": 2500},
+  {"room_id": "201", "room_type": "Double", "capacity": 2, "rate": 4000},
+  {"room_id": "202", "room_type": "Double", "capacity": 2, "rate": 4000},
+  {"room_id": "203", "room_type": "Double", "capacity": 2, "rate": 4000},
+  {"room_id": "301", "room_type": "Suite",  "capacity": 4, "rate": 7500},
+  {"room_id": "302", "room_type": "Suite",  "capacity": 4, "rate": 7500}
+]

@@ -1,0 +1,26 @@
+digraph G {
+  rankdir=LR; nodesep=0.5; ranksep=0.6; splines=true; fontname="Helvetica"; node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11]; edge [fontname="Helvetica", fontsize=9];
+  label="Group 171 - Hotel Booking Assistant: architecture (Phase I)"; labelloc=t; fontsize=14;
+  user [label="User\n(traveller)", shape=oval, fillcolor="#eeeeee"];
+  subgraph cluster_ui { label="Member 4 - Interface"; style=dashed; color="#888888";
+    ui [label="app.py (Streamlit chat)\nhotel_bot/cli.py (terminal)", fillcolor="#dbeafe"]; }
+  subgraph cluster_nlu { label="Member 1 - NLU  (hotel_bot/nlu.py)"; style=dashed; color="#888888";
+    pre [label="Pre-processing\nlower-case, trim", fillcolor="#dcfce7"];
+    rp [label="RuleParser (default)\nregex slots + date resolver", fillcolor="#dcfce7"];
+    lp [label="LLMParser (optional)\nOpenAI-compatible API\n(vLLM on lab GPU)\nfalls back to rules", fillcolor="#f0fdf4"];
+    pr [label="ParseResult\nintent + slots", shape=note, fillcolor="#ffffff"]; }
+  subgraph cluster_dm { label="Member 2 - Dialogue manager  (hotel_bot/dialogue_manager.py)"; style=dashed; color="#888888";
+    st [label="BookingState\ncheck_in, check_out, guests,\nroom_type, phase, pending,\noffer, alternatives", shape=cylinder, fillcolor="#fef3c7"];
+    ap [label="Apply slots &\ncorrections\n(dependency re-check)", fillcolor="#fef9c3"];
+    va [label="Validate\n(rules + capacity)", fillcolor="#fef9c3"];
+    pol [label="Policy\nask missing | offer |\nalternatives | confirm", fillcolor="#fef9c3"];
+    rg [label="Response generation\n(templates)", fillcolor="#fef9c3"]; }
+  subgraph cluster_svc { label="Member 3 - Mock services  (hotel_bot/services.py)"; style=dashed; color="#888888";
+    look [label="Lookups\nsearch_availability()\nfind_alternatives()\nget_booking()", fillcolor="#fce7f3"];
+    wr [label="Write\ncreate_booking()\n(after 'yes' only)", fillcolor="#fce7f3"];
+    data [label="data/rooms.json\ndata/bookings.json", shape=cylinder, fillcolor="#fdf2f8"]; }
+  logs [label="logs/*.jsonl\n(turn log)", shape=note, fillcolor="#ffffff"];
+  user -> ui [label="message"]; ui -> pre; pre -> rp; pre -> lp [style=dashed, label="NLU_BACKEND=llm"];
+  rp -> pr; lp -> pr; pr -> ap; ap -> st [dir=both]; ap -> va; va -> pol; pol -> look [dir=both, xlabel="query / rooms, alternatives"];
+  pol -> wr [dir=both, xlabel="after 'yes' / booking ID or error"]; look -> data; wr -> data; pol -> rg; rg -> ui [label="reply"]; ui -> user; rg -> logs [style=dotted];
+}
