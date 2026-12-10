@@ -21,7 +21,7 @@ Shall I book it? (yes / no - or tell me what to change)
 
 **Assistant:** ✅ **Booking confirmed.**  
   
-- Booking ID: **HTL-234F05**  
+- Booking ID: **HTL-B961B6**  
 - Status: CONFIRMED  
 - Room: Double (room 201)  
 - Check-in: Sun 20 Dec 2026  
@@ -29,7 +29,7 @@ Shall I book it? (yes / no - or tell me what to change)
 - Guests: 2  
 - Total: ₹8,000  
   
-Keep this booking ID. You can ask me to *show booking HTL-234F05* at any time.
+Keep this booking ID. You can ask me to *show booking HTL-B961B6* at any time.
 
 **Result:** PASS  (final phase: `booked`)
 
@@ -70,7 +70,7 @@ Shall I book it? (yes / no - or tell me what to change)
 
 **Assistant:** ✅ **Booking confirmed.**  
   
-- Booking ID: **HTL-1A4FF8**  
+- Booking ID: **HTL-4B27F5**  
 - Status: CONFIRMED  
 - Room: Single (room 101)  
 - Check-in: Fri 11 Dec 2026  
@@ -78,7 +78,7 @@ Shall I book it? (yes / no - or tell me what to change)
 - Guests: 1  
 - Total: ₹7,500  
   
-Keep this booking ID. You can ask me to *show booking HTL-1A4FF8* at any time.
+Keep this booking ID. You can ask me to *show booking HTL-4B27F5* at any time.
 
 **Result:** PASS  (final phase: `booked`)
 
@@ -101,16 +101,16 @@ Shall I book it? (yes / no - or tell me what to change)
 
 **User:** Actually make it Friday instead
 
-**Assistant:** Updated check-in date: Sun 20 Dec 2026 → **Fri 11 Dec 2026**.  
+**Assistant:** Updated check-in date: Sun 20 Dec 2026 → **Fri 18 Dec 2026**.  
   
-Updated check-out date: Tue 22 Dec 2026 → **Sun 13 Dec 2026**.  
+Updated check-out date: Tue 22 Dec 2026 → **Sun 20 Dec 2026**.  
   
 The previous offer is withdrawn - re-checking availability with the new details.  
   
 Good news - a **Double** room is available.  
   
-- Check-in: Fri 11 Dec 2026  
-- Check-out: Sun 13 Dec 2026 (2 night(s))  
+- Check-in: Fri 18 Dec 2026  
+- Check-out: Sun 20 Dec 2026 (2 night(s))  
 - Guests: 2  
 - Rate: ₹4,000/night, total **₹8,000**  
   
@@ -120,15 +120,15 @@ Shall I book it? (yes / no - or tell me what to change)
 
 **Assistant:** ✅ **Booking confirmed.**  
   
-- Booking ID: **HTL-08E033**  
+- Booking ID: **HTL-DE23B4**  
 - Status: CONFIRMED  
 - Room: Double (room 201)  
-- Check-in: Fri 11 Dec 2026  
-- Check-out: Sun 13 Dec 2026 (2 night(s))  
+- Check-in: Fri 18 Dec 2026  
+- Check-out: Sun 20 Dec 2026 (2 night(s))  
 - Guests: 2  
 - Total: ₹8,000  
   
-Keep this booking ID. You can ask me to *show booking HTL-08E033* at any time.
+Keep this booking ID. You can ask me to *show booking HTL-DE23B4* at any time.
 
 **Result:** PASS  (final phase: `booked`)
 
@@ -163,7 +163,7 @@ Shall I book it? (yes / no - or tell me what to change)
 
 **Assistant:** ✅ **Booking confirmed.**  
   
-- Booking ID: **HTL-FEE523**  
+- Booking ID: **HTL-A0E8ED**  
 - Status: CONFIRMED  
 - Room: Suite (room 302)  
 - Check-in: Sat 26 Dec 2026  
@@ -171,7 +171,7 @@ Shall I book it? (yes / no - or tell me what to change)
 - Guests: 3  
 - Total: ₹15,000  
   
-Keep this booking ID. You can ask me to *show booking HTL-FEE523* at any time.
+Keep this booking ID. You can ask me to *show booking HTL-A0E8ED* at any time.
 
 **Result:** PASS  (final phase: `booked`)
 
@@ -217,7 +217,7 @@ Shall I book it? (yes / no - or tell me what to change)
 
 **Assistant:** ✅ **Booking confirmed.**  
   
-- Booking ID: **HTL-5EDC04**  
+- Booking ID: **HTL-5E3DE7**  
 - Status: CONFIRMED  
 - Room: Suite (room 301)  
 - Check-in: Tue 15 Dec 2026  
@@ -225,13 +225,13 @@ Shall I book it? (yes / no - or tell me what to change)
 - Guests: 3  
 - Total: ₹15,000  
   
-Keep this booking ID. You can ask me to *show booking HTL-5EDC04* at any time.
+Keep this booking ID. You can ask me to *show booking HTL-5E3DE7* at any time.
 
 **User:** show my booking
 
 **Assistant:** Here is that booking:  
   
-- Booking ID: **HTL-5EDC04**  
+- Booking ID: **HTL-5E3DE7**  
 - Status: CONFIRMED  
 - Room: Suite (room 301)  
 - Check-in: Tue 15 Dec 2026  
@@ -323,7 +323,7 @@ Shall I book it? (yes / no - or tell me what to change)
 
 **Assistant:** ✅ **Booking confirmed.**  
   
-- Booking ID: **HTL-B6D4A8**  
+- Booking ID: **HTL-9E239F**  
 - Status: CONFIRMED  
 - Room: Single (room 101)  
 - Check-in: Sun 20 Dec 2026  
@@ -331,7 +331,7 @@ Shall I book it? (yes / no - or tell me what to change)
 - Guests: 1  
 - Total: ₹2,500  
   
-Keep this booking ID. You can ask me to *show booking HTL-B6D4A8* at any time.
+Keep this booking ID. You can ask me to *show booking HTL-9E239F* at any time.
 
 **Result:** PASS  (final phase: `booked`)
 

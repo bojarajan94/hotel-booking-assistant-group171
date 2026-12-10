@@ -27,7 +27,7 @@ Shall I book it? (yes / no - or tell me what to change)
 
 **Assistant:** ✅ **Booking confirmed.**  
   
-- Booking ID: **HTL-FEE523**  
+- Booking ID: **HTL-A0E8ED**  
 - Status: CONFIRMED  
 - Room: Suite (room 302)  
 - Check-in: Sat 26 Dec 2026  
@@ -35,6 +35,6 @@ Shall I book it? (yes / no - or tell me what to change)
 - Guests: 3  
 - Total: ₹15,000  
   
-Keep this booking ID. You can ask me to *show booking HTL-FEE523* at any time.
+Keep this booking ID. You can ask me to *show booking HTL-A0E8ED* at any time.
 
 **Result:** PASS  (final phase: `booked`)

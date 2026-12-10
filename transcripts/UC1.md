@@ -17,7 +17,7 @@ Shall I book it? (yes / no - or tell me what to change)
 
 **Assistant:** ✅ **Booking confirmed.**  
   
-- Booking ID: **HTL-234F05**  
+- Booking ID: **HTL-B961B6**  
 - Status: CONFIRMED  
 - Room: Double (room 201)  
 - Check-in: Sun 20 Dec 2026  
@@ -25,6 +25,6 @@ Shall I book it? (yes / no - or tell me what to change)
 - Guests: 2  
 - Total: ₹8,000  
   
-Keep this booking ID. You can ask me to *show booking HTL-234F05* at any time.
+Keep this booking ID. You can ask me to *show booking HTL-B961B6* at any time.
 
 **Result:** PASS  (final phase: `booked`)

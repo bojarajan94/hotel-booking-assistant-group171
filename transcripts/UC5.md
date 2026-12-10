@@ -38,7 +38,7 @@ Shall I book it? (yes / no - or tell me what to change)
 
 **Assistant:** ✅ **Booking confirmed.**  
   
-- Booking ID: **HTL-5EDC04**  
+- Booking ID: **HTL-5E3DE7**  
 - Status: CONFIRMED  
 - Room: Suite (room 301)  
 - Check-in: Tue 15 Dec 2026  
@@ -46,13 +46,13 @@ Shall I book it? (yes / no - or tell me what to change)
 - Guests: 3  
 - Total: ₹15,000  
   
-Keep this booking ID. You can ask me to *show booking HTL-5EDC04* at any time.
+Keep this booking ID. You can ask me to *show booking HTL-5E3DE7* at any time.
 
 **User:** show my booking
 
 **Assistant:** Here is that booking:  
   
-- Booking ID: **HTL-5EDC04**  
+- Booking ID: **HTL-5E3DE7**  
 - Status: CONFIRMED  
 - Room: Suite (room 301)  
 - Check-in: Tue 15 Dec 2026  

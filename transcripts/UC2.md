@@ -33,7 +33,7 @@ Shall I book it? (yes / no - or tell me what to change)
 
 **Assistant:** ✅ **Booking confirmed.**  
   
-- Booking ID: **HTL-1A4FF8**  
+- Booking ID: **HTL-4B27F5**  
 - Status: CONFIRMED  
 - Room: Single (room 101)  
 - Check-in: Fri 11 Dec 2026  
@@ -41,6 +41,6 @@ Shall I book it? (yes / no - or tell me what to change)
 - Guests: 1  
 - Total: ₹7,500  
   
-Keep this booking ID. You can ask me to *show booking HTL-1A4FF8* at any time.
+Keep this booking ID. You can ask me to *show booking HTL-4B27F5* at any time.
 
 **Result:** PASS  (final phase: `booked`)
