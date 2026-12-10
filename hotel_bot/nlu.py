@@ -54,6 +54,7 @@ class ParseResult:
     intent: str = "unknown"           # book | change | confirm | deny | reset | lookup | greet | help | thanks | retry | out_of_scope | unknown
     slots: dict = field(default_factory=dict)   # check_in, check_out (date), nights, guests (int), room_type (str)
     date_target: str | None = None    # for a single date: "check_in", "check_out" or None (not said)
+    date_is_weekday: bool = False     # the single date was a bare weekday ("Friday", not "next Friday")
     bare_number: int | None = None    # a number with no unit, e.g. "make it 3" - meaning depends on context
     unknown_room_type: str | None = None
     booking_id: str | None = None
@@ -191,7 +192,9 @@ class RuleParser:
                 d2 += timedelta(days=7 * ((d1 - d2).days // 7 + 1))
             r.slots["check_in"], r.slots["check_out"] = d1, d2
         elif len(dates) == 1:
-            pos, d, _ = dates[0]
+            pos, d, kind = dates[0]
+            # "Friday" alone can be re-anchored to the dates already chosen; "next/this Friday" stays relative to today
+            r.date_is_weekday = kind == "weekday" and not re.match(r"(next|this|coming)\s", t[pos:])
             before = t[max(0, pos - 30):pos]
             if re.search(r"(check[\s-]?out|checkout|leav|depart|until|till|through)\w*\W*(on|to|date|is|be|as)?\W*$", before) \
                     or re.search(r"check[\s-]?out", t) and not re.search(r"check[\s-]?in", t):

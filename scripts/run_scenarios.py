@@ -39,7 +39,7 @@ SCENARIOS = [
         "id": "UC3", "title": "Change of dates after a room is offered",
         "turns": ["Double room for 2 from 2026-12-20 to 2026-12-22", "Actually make it Friday instead", "yes"],
         "check": lambda dm, out: "withdrawn" in out[1] and dm.state.phase == "booked"
-        and "Fri 11 Dec 2026" in out[2] and "Sun 13 Dec 2026" in out[2],
+        and "Fri 18 Dec 2026" in out[2] and "Sun 20 Dec 2026" in out[2],
         "success": "Offer withdrawn, availability re-checked for new dates, 2-night stay kept, booked",
     },
     {

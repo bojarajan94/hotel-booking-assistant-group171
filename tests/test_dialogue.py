@@ -31,6 +31,18 @@ def test_date_change_after_offer_rechecks_and_keeps_length(bot):
     assert bot.state.phase == "offered"
 
 
+def test_weekday_change_stays_near_original_dates(bot):
+    talk(bot, "double room for 2 from 20 dec to 22 dec")
+    bot.respond("actually make it friday instead")
+    assert str(bot.state.check_in) == "2026-12-18" and str(bot.state.check_out) == "2026-12-20"
+
+
+def test_next_weekday_is_still_relative_to_today(bot):
+    talk(bot, "double room for 2 from 20 dec to 22 dec")
+    bot.respond("make it next friday instead")
+    assert str(bot.state.check_in) == "2026-12-11"
+
+
 def test_guest_change_revalidates_room_capacity(bot):
     talk(bot, "double room, 2 guests, 15 dec for 2 nights")
     out = bot.respond("make it 3 guests")

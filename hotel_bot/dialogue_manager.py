@@ -26,6 +26,13 @@ from .services import (RULES, BookingNotFound, HotelService, RoomNoLongerAvailab
                        ServiceError, ServiceUnavailable)
 
 SLOT_ORDER = ["check_in", "check_out", "guests", "room_type"]
+
+
+def weekday_near(anchor: date, weekday: int, today: date) -> date:
+    """The given weekday within 3 days of anchor (e.g. Friday near Sun 20 Dec -> Fri 18 Dec).
+    Never in the past: if that day has gone, use the same weekday a week later."""
+    d = anchor + timedelta(days=(weekday - anchor.weekday() + 3) % 7 - 3)
+    return d if d >= today else d + timedelta(days=7)
 SLOT_LABEL = {"check_in": "check-in date", "check_out": "check-out date", "guests": "number of guests",
               "room_type": "room type"}
 
@@ -204,7 +211,10 @@ class DialogueManager:
             if s.pending == "check_out" and s.check_in:
                 slots["check_out"] = d
             elif s.check_in and s.check_out:
-                # "make it Friday instead": move the stay, keep its length
+                # "make it Friday instead": move the stay, keep its length.
+                # A bare weekday means that day in the week already being discussed, not the next one from today.
+                if p.date_is_weekday:
+                    d = weekday_near(s.check_in, d.weekday(), self.today)
                 slots["check_in"] = d
                 if "nights" not in slots:
                     slots["nights"] = old_nights
